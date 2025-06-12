@@ -16,7 +16,7 @@ export default function Home() {
 
   return (
     <>
-      <div className="flex flex-col items-center justify-center h-screen bg-white">
+      <div className="flex flex-col items-center justify-center h-screen bg-white overflow-hidden">
         <div className="relative">
           {/* Ground Shadow */}
           <div className="absolute -bottom-3 left-1/2 -translate-x-1/2 w-40 h-10 bg-black/50 rounded-[100%] blur-xl z-0 fou-nd2" />
